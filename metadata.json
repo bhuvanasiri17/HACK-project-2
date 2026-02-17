@@ -1,0 +1,8 @@
+
+{
+  "name": "Industrial Tag AI Scanner",
+  "description": "A Nike-inspired industrial inventory system that uses Gemini AI to extract machine part data from physical tags and maintain a live, structured inventory.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
